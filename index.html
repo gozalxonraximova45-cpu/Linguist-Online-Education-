@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Linguist Online Education - Improve your writing skills from beginner to advanced levels">
+    <title>Linguist Online Education - Write & Improve Your Skills</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-wrapper">
+                    <div class="logo">
+                        <a href="/" class="logo-link">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span class="logo-text">Linguist</span>
+                        </a>
+                    </div>
+                    <ul class="nav-menu">
+                        <li><a href="#home" data-i18n="nav.home">Home</a></li>
+                        <li><a href="#about" data-i18n="nav.about">About</a></li>
+                        <li><a href="#courses" data-i18n="nav.courses">Courses</a></li>
+                        <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+                    </ul>
+                    <div class="nav-actions">
+                        <div class="language-switcher">
+                            <button class="lang-btn active" data-lang="en">
+                                <i class="fas fa-globe"></i>
+                                <span>EN</span>
+                            </button>
+                            <button class="lang-btn" data-lang="ru">
+                                <span>RU</span>
+                            </button>
+                            <button class="lang-btn" data-lang="uz">
+                                <span>UZ</span>
+                            </button>
+                        </div>
+                        <button class="btn btn-outline" id="signInBtn" data-i18n="btn.signIn">Sign In</button>
+                        <button class="btn btn-primary" id="createProfileBtn" data-i18n="btn.createProfile">Create Profile</button>
+                    </div>
+                    <div class="mobile-menu-toggle">
+                        <i class="fas fa-bars"></i>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title" data-i18n="hero.title">Linguist Online Education</h1>
+                <p class="hero-subtitle" data-i18n="hero.subtitle">Developed for learners worldwide, Linguist Online Education is a FREE tool powered by AI that helps every learner to improve their English writing skills from beginner to advanced levels.</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-large btn-primary" id="startWritingBtn" data-i18n="hero.startWriting">Start Writing</button>
+                    <a href="#download-app" class="btn btn-large btn-outline" data-i18n="hero.downloadApp">
+                        <i class="fas fa-mobile-alt"></i>
+                        <span>Download Mobile App</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- General Information Section -->
+    <section class="general-info">
+        <div class="container">
+            <div class="info-content">
+                <h2 class="section-title" data-i18n="info.title">About Linguist Online Education</h2>
+                <p class="info-description" data-i18n="info.description">Linguist Online Education is a comprehensive AI-powered online learning platform designed to help learners improve their writing skills at all levels - from complete beginners to advanced writers. Our platform uses advanced AI technology to offer structured courses, interactive exercises, and intelligent real-time feedback to ensure continuous improvement.</p>
+                <div class="info-features">
+                    <div class="info-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span data-i18n="info.feature1">Choose from hundreds of tasks at all levels and start writing, or create your own tasks</span>
+                    </div>
+                    <div class="info-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span data-i18n="info.feature2">Submit your writing and get a result linked to the international standard, the CEFR</span>
+                    </div>
+                    <div class="info-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span data-i18n="info.feature3">Get automatic feedback on where your writing may need improvement</span>
+                    </div>
+                    <div class="info-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span data-i18n="info.feature4">Make changes and check again to improve your writing continuously</span>
+                    </div>
+                </div>
+                <div class="info-actions">
+                    <p data-i18n="info.learners">Use the free tool without registering or create a profile to save your work and try more writing tasks.</p>
+                    <div class="info-buttons">
+                        <button class="btn btn-primary" id="infoCreateProfileBtn" data-i18n="btn.createProfile">Create Profile</button>
+                        <button class="btn btn-outline" id="infoStartWritingBtn" data-i18n="hero.startWriting">Start Writing</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="about">
+        <div class="container">
+            <h2 class="section-title" data-i18n="features.title">Why Choose Linguist?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-tasks"></i>
+                    </div>
+                    <h3 data-i18n="features.choose.title">Choose from Hundreds of Tasks</h3>
+                    <p data-i18n="features.choose.description">Select from hundreds of writing tasks at all levels (beginner to advanced) and start writing, or create your own custom tasks.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3 data-i18n="features.level.title">International Standards</h3>
+                    <p data-i18n="features.level.description">Submit your writing and get results linked to the international standard, the CEFR (Common European Framework of Reference).</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3 data-i18n="features.feedback.title">Automatic Feedback</h3>
+                    <p data-i18n="features.feedback.description">Get instant automatic feedback on where your writing may need improvement. Make changes and check again to improve your writing continuously.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-signal"></i>
+                    </div>
+                    <h3 data-i18n="features.levels.title">All Levels</h3>
+                    <p data-i18n="features.levels.description">From beginner to advanced - we have courses and tasks for every level of learning. Progress at your own pace.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-language"></i>
+                    </div>
+                    <h3 data-i18n="features.multilang.title">Multi-Language Support</h3>
+                    <p data-i18n="features.multilang.description">Our platform supports Uzbek, Russian, and English languages for a seamless learning experience in your preferred language.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3 data-i18n="features.mobile.title">Mobile Learning</h3>
+                    <p data-i18n="features.mobile.description">Download our mobile app and learn on the go. Available for iOS and Android devices.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3 data-i18n="features.ai.title">AI-Powered Learning</h3>
+                    <p data-i18n="features.ai.description">Our platform integrates advanced AI technology to provide personalized feedback, intelligent writing analysis, and adaptive learning experiences tailored to your individual progress and needs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section class="courses" id="courses">
+        <div class="container">
+            <h2 class="section-title" data-i18n="courses.title">Writing Courses</h2>
+            <p class="section-subtitle" data-i18n="courses.subtitle">Choose your level and start improving your writing skills today</p>
+            <div class="courses-grid">
+                <div class="course-card">
+                    <div class="course-level beginner">A1-A2</div>
+                    <h3 data-i18n="courses.beginner.title">Beginner</h3>
+                    <p data-i18n="courses.beginner.description">Start your writing journey with basic tasks and exercises designed for beginners.</p>
+                    <ul class="course-features">
+                        <li data-i18n="courses.beginner.feature1">Basic vocabulary and grammar</li>
+                        <li data-i18n="courses.beginner.feature2">Simple sentence structures</li>
+                        <li data-i18n="courses.beginner.feature3">Daily writing exercises</li>
+                    </ul>
+                    <button class="btn btn-primary" data-i18n="courses.start">Start Course</button>
+                </div>
+                <div class="course-card">
+                    <div class="course-level intermediate">B1-B2</div>
+                    <h3 data-i18n="courses.intermediate.title">Intermediate</h3>
+                    <p data-i18n="courses.intermediate.description">Enhance your writing skills with more complex tasks and detailed feedback.</p>
+                    <ul class="course-features">
+                        <li data-i18n="courses.intermediate.feature1">Complex sentence structures</li>
+                        <li data-i18n="courses.intermediate.feature2">Essay writing techniques</li>
+                        <li data-i18n="courses.intermediate.feature3">Advanced grammar practice</li>
+                    </ul>
+                    <button class="btn btn-primary" data-i18n="courses.start">Start Course</button>
+                </div>
+                <div class="course-card">
+                    <div class="course-level advanced">C1-C2</div>
+                    <h3 data-i18n="courses.advanced.title">Advanced</h3>
+                    <p data-i18n="courses.advanced.description">Master professional writing with advanced techniques and expert-level tasks.</p>
+                    <ul class="course-features">
+                        <li data-i18n="courses.advanced.feature1">Professional writing styles</li>
+                        <li data-i18n="courses.advanced.feature2">Academic and business writing</li>
+                        <li data-i18n="courses.advanced.feature3">Master-level feedback</li>
+                    </ul>
+                    <button class="btn btn-primary" data-i18n="courses.start">Start Course</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download App Section -->
+    <section class="download-app" id="download-app">
+        <div class="container">
+            <div class="download-content">
+                <div class="download-text">
+                    <h2 data-i18n="download.title">Learn Anywhere, Anytime</h2>
+                    <p data-i18n="download.description">Download our mobile app and take your learning with you. Practice writing on your phone or tablet, sync your progress across all devices, and never miss a day of learning.</p>
+                    <div class="download-buttons">
+                        <a href="#" class="download-btn app-store" data-i18n="download.appStore" aria-label="Download on App Store">
+                            <i class="fab fa-apple"></i>
+                            <div>
+                                <span class="download-label" data-i18n="download.download">Download on the</span>
+                                <span class="download-store">App Store</span>
+                            </div>
+                        </a>
+                        <a href="#" class="download-btn google-play" data-i18n="download.googlePlay" aria-label="Get it on Google Play">
+                            <i class="fab fa-google-play"></i>
+                            <div>
+                                <span class="download-label" data-i18n="download.download">Get it on</span>
+                                <span class="download-store">Google Play</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="download-image">
+                    <div class="phone-mockup">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 data-i18n="footer.linguist">Linguist</h3>
+                    <p data-i18n="footer.description">Your trusted AI-powered partner in improving writing skills from beginner to advanced levels.</p>
+                </div>
+                <div class="footer-section">
+                    <h4 data-i18n="footer.learners">Learners</h4>
+                    <ul>
+                        <li><a href="#" data-i18n="footer.freeTool">Use Free Tool</a></li>
+                        <li><a href="#" data-i18n="footer.createProfile">Create Profile</a></li>
+                        <li><a href="#" data-i18n="footer.writingTasks">Writing Tasks</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-i18n="footer.teachers">Teachers & Organizations</h4>
+                    <ul>
+                        <li><a href="#" data-i18n="footer.classView">Class View</a></li>
+                        <li><a href="#" data-i18n="footer.organizations">Organizations</a></li>
+                        <li><a href="#" data-i18n="footer.cefr">CEFR Standards</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-i18n="footer.legal">Legal</h4>
+                    <ul>
+                        <li><a href="#" data-i18n="footer.terms">Terms & Conditions</a></li>
+                        <li><a href="#" data-i18n="footer.privacy">Privacy Policy</a></li>
+                        <li><a href="#" data-i18n="footer.accessibility">Accessibility</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-i18n="footer.contact">Contact Us</h4>
+                    <ul class="contact-info">
+                        <li>
+                            <a href="tel:+998903182826" class="contact-link">
+                                <i class="fas fa-phone"></i>
+                                <span>+998 90 318 28 26</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://t.me/get_onlinedu" target="_blank" rel="noopener noreferrer" class="contact-link">
+                                <i class="fab fa-telegram"></i>
+                                <span>@get_onlinedu</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://instagram.com/get_onlinedu" target="_blank" rel="noopener noreferrer" class="contact-link">
+                                <i class="fab fa-instagram"></i>
+                                <span>@get_onlinedu</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Linguist Online Education. <span data-i18n="footer.rights">All rights reserved.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sign In Modal -->
+    <div class="modal" id="signInModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 data-i18n="modal.signIn.title">Sign In</h2>
+            <form id="signInForm">
+                <div class="form-group">
+                    <label for="signInEmail" data-i18n="modal.email">Email</label>
+                    <input type="email" id="signInEmail" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="signInPassword" data-i18n="modal.password">Password</label>
+                    <input type="password" id="signInPassword" name="password" required>
+                </div>
+                <div class="form-group">
+                    <a href="#" class="forgot-password" data-i18n="modal.forgotPassword">Forgot password?</a>
+                </div>
+                <button type="submit" class="btn btn-primary btn-full" data-i18n="modal.signIn.submit">Sign In</button>
+            </form>
+            <p class="modal-footer">
+                <span data-i18n="modal.noAccount">Don't have an account?</span>
+                <a href="#" id="switchToCreate" data-i18n="modal.createAccount">Create Profile</a>
+            </p>
+        </div>
+    </div>
+
+    <!-- Create Profile Modal -->
+    <div class="modal" id="createProfileModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 data-i18n="modal.createProfile.title">Create Profile</h2>
+            <form id="createProfileForm">
+                <div class="form-group">
+                    <label for="createName" data-i18n="modal.name">Full Name</label>
+                    <input type="text" id="createName" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="createEmail" data-i18n="modal.email">Email</label>
+                    <input type="email" id="createEmail" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="createPassword" data-i18n="modal.password">Password</label>
+                    <input type="password" id="createPassword" name="password" required minlength="8">
+                </div>
+                <div class="form-group">
+                    <label for="confirmPassword" data-i18n="modal.confirmPassword">Confirm Password</label>
+                    <input type="password" id="confirmPassword" name="confirmPassword" required>
+                </div>
+                <div class="form-group">
+                    <label for="userLevel" data-i18n="modal.level">Your Level</label>
+                    <select id="userLevel" name="level" required>
+                        <option value="" data-i18n="modal.selectLevel">Select your level</option>
+                        <option value="beginner" data-i18n="courses.beginner.title">Beginner (A1-A2)</option>
+                        <option value="intermediate" data-i18n="courses.intermediate.title">Intermediate (B1-B2)</option>
+                        <option value="advanced" data-i18n="courses.advanced.title">Advanced (C1-C2)</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary btn-full" data-i18n="modal.createProfile.submit">Create Profile</button>
+            </form>
+            <p class="modal-footer">
+                <span data-i18n="modal.haveAccount">Already have an account?</span>
+                <a href="#" id="switchToSignIn" data-i18n="modal.signInLink">Sign In</a>
+            </p>
+        </div>
+    </div>
+
+    <script src="translations.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
